@@ -1,0 +1,9 @@
+  ci-bash:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Shellcheck
+        run: shellcheck hello.sh
+      - name: Run script
+        run: bash hello.sh Ola
+
